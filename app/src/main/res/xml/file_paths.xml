@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal / External storage files (MANAGE_EXTERNAL_STORAGE / SD paths) -->
+    <external-path name="external_storage" path="." />
+    <!-- App-specific files & cache -->
+    <cache-path name="cache" path="." />
+    <files-path name="files" path="." />
+</paths>
